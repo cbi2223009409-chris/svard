@@ -1,2 +1,2 @@
 # svard
-Documentación de las aplicaciones del Proyecto
+Documentación de las aplicaciones del Proyecto SVARD
